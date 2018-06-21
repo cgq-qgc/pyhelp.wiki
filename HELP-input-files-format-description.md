@@ -31,11 +31,11 @@ C
 `IF (IRUN .EQ. 2)` : used input a curve number and have the program adjust it for surface slope conditions<br>
 `IF (IRUN .EQ. 3)` : the program compute a value based on the vegetative cover type, the default soil type and the surface slope condition.
 
-`CNII`: curve number corresponding to antecedent condition II (AMC-II) in the SCS method and adjusted for slope.<br>
-`OCN2`: AMC-II curve number for mild slope (unajusted for slope)<br>
-`SSLOPE`: surface slope
-`SLENG`: slope length
-`ITSOIL` : default soil type
+`CNII` : curve number corresponding to antecedent condition II (AMC-II) in the SCS method and adjusted for slope.<br>
+`OCN2` : AMC-II curve number for mild slope (unajusted for slope)<br>
+`SSLOPE` : surface slope<br>
+`SLENG` : slope length<br>
+`ITSOIL` : default soil type<br>
 `IVEG` : vegetation cover type
 
 
