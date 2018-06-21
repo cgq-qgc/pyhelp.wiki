@@ -27,7 +27,7 @@ C
  1140 CONTINUE
 ```
 
-## D11 : Surface condition (Evapotranspiration + Runoff)
+## D11 : Surface condition (Evapotranspiration)
 The format of the D11 input files can be deduced from the FORTRAN code that reads the data :<br>
 (https://github.com/jnsebgosselin/pyhelp/blob/master/pyhelp/HELP3O.FOR#L1299)
 ```FORTRAN
