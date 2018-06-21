@@ -26,6 +26,18 @@ C
  5130 FORMAT(F7.0,2F6.0,I3,F13.0,2F7.0,I2,G14.6)
  1140 CONTINUE
 ```
+`IRUN` : flag that tells HELP how to determine the curve number (CN) from the user inputs<br>
+`IF (IRUN .EQ. 1)` : user input a value of CN2 directly<br>
+`IF (IRUN .EQ. 2)` : used input a curve number and have the program adjust it for surface slope conditions<br>
+`IF (IRUN .EQ. 3)` : the program compute a value based on the vegetative cover type, the default soil type and the surface slope condition.
+
+`CNII`: curve number corresponding to antecedent condition II (AMC-II) in the SCS method and adjusted for slope.<br>
+`OCN2`: AMC-II curve number for mild slope (unajusted for slope)<br>
+`SSLOPE`: surface slope
+`SLENG`: slope length
+`ITSOIL` : default soil type
+`IVEG` : vegetation cover type
+
 
 ## D11 : Surface condition (Evapotranspiration)
 The format of the D11 input files can be deduced from the FORTRAN code that reads the data :<br>
@@ -38,3 +50,4 @@ The format of the D11 input files can be deduced from the FORTRAN code that read
  5050 FORMAT (I2/A40)
  5060 FORMAT (F10.2,I4,I4,F7.0,F8.0,5F5.0)
 ```
+
