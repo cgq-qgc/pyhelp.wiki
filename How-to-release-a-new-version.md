@@ -1,0 +1,3 @@
+- Bump version in `appveyor.yml`
+- Bump version in `__init__.py`
+- Wait for AppVeyor to build the `pip` and `conda` packages.
