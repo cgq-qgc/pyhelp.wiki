@@ -1,4 +1,4 @@
-- Bump version in `appveyor.yml` and `__init__.py`
+- Bump version in `appveyor.yml` and `__init__.py` and `recipe\meta.yaml`
 - Wait for AppVeyor to build the `pip` and `conda` packages successfully.
 - Download the `pip` and `conda` packages from AppVeyor artifacts.
 - Publish the new release in GitHub.
