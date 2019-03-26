@@ -1,4 +1,4 @@
-- Bump version in `appveyor.yml` and `__init__.py` and `recipe\meta.yaml`
+- Bump version in `appveyor.yml`, `__init__.py`, and `recipe\meta.yaml`
 - Wait for AppVeyor to build the `pip` and `conda` packages successfully.
 - Download the `pip` and `conda` packages from AppVeyor artifacts.
 - Publish the new release in GitHub.
@@ -6,5 +6,5 @@
 - Publish to PyPi with :
   - `twine upload pyhelp-0.1.1.tar.gz`
   - `twine upload pyhelp-0.1.1.dev0-cp36-cp36m-win_amd64.whl`
-- Bump version back to `dev0` in `appveyor.yml` and `__init__.py`
+- Bump version back to `dev0` in `appveyor.yml`, `__init__.py`, and `recipe\meta.yaml`
 
