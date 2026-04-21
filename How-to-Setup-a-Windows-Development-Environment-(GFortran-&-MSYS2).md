@@ -16,6 +16,7 @@ MSYS2 is a software distribution and building platform for Windows that provides
 In the MSYS2 terminal, run the following command to update the package database and base packages:
 ```bash
 pacman -Syu
+```
 
 _(Note: If the terminal prompts you to close it during the update, close it, reopen it, and run pacman -Su to finish the update)._
 
